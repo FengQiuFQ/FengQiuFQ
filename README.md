@@ -10,16 +10,16 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon/device-mobile-24.svg?color=%23f0b27c">
-    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/device-mobile-24.svg" width="21" height="21" align="absmiddle" alt="移动端"></picture>&#8288;&nbsp;&nbsp;Android&nbsp;·&nbsp;Kotlin&nbsp;·&nbsp;Compose &emsp;
+    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/device-mobile-24.svg" width="21" height="21" align="absmiddle" alt="移动端"></picture>&ensp;Android&ensp;·&ensp;Kotlin&ensp;·&ensp;Compose<br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon/cpu-24.svg?color=%23f0b27c">
-    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/cpu-24.svg" width="21" height="21" align="absmiddle" alt="系统"></picture>&#8288;&nbsp;&nbsp;C/C++&nbsp;·&nbsp;ARM64&nbsp;·&nbsp;Linux&nbsp;·&nbsp;UEFI<br>
+    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/cpu-24.svg" width="21" height="21" align="absmiddle" alt="系统"></picture>&ensp;C/C++&ensp;·&ensp;ARM64&ensp;·&ensp;Linux&ensp;·&ensp;UEFI<br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon/browser-24.svg?color=%23f0b27c">
-    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/browser-24.svg" width="21" height="21" align="absmiddle" alt="Web"></picture>&#8288;&nbsp;&nbsp;TypeScript&nbsp;·&nbsp;React&nbsp;·&nbsp;FastAPI &emsp;
+    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/browser-24.svg" width="21" height="21" align="absmiddle" alt="Web"></picture>&ensp;TypeScript&ensp;·&ensp;React&ensp;·&ensp;FastAPI<br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon/terminal-24.svg?color=%23f0b27c">
-    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/terminal-24.svg" width="21" height="21" align="absmiddle" alt="工具"></picture>&#8288;&nbsp;&nbsp;Python&nbsp;·&nbsp;Shell&nbsp;·&nbsp;Docker&nbsp;·&nbsp;Git
+    <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/terminal-24.svg" width="21" height="21" align="absmiddle" alt="工具"></picture>&ensp;Python&ensp;·&ensp;Shell&ensp;·&ensp;Docker&ensp;·&ensp;Git
 </p>
 
 ### [iDroid](https://github.com/tiann/iDroid) &nbsp; <sub>主要贡献者　[提交数第 3](https://github.com/tiann/iDroid/graphs/contributors)（2026.12）</sub>
