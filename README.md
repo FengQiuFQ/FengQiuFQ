@@ -31,18 +31,18 @@
 
 | 项目 | 我在做什么 |
 | :--- | :--- |
-| **[Maple Code](https://github.com/FengQiuFQ/Maple_Code)** | 基于 [Eta](https://github.com/Mangi-11/Eta) 开发的 Android 编程智能体。用手机上的 Linux 终端、编辑器和 MCP 工具复现问题、改代码、跑测试。 |
+| **[Maple Code](https://github.com/FengQiuFQ/Maple_Code)** | 基于 [Eta](https://github.com/Mangi-11/Eta) 的 Android 编程智能体。用本地 Linux 终端和 MCP 工具在手机上改代码、跑测试。 |
 | **[MapleSU](https://github.com/FengQiuFQ/MapleSU)** | Android 授权与模块管理器。我维护 Material 和 Miuix 两套界面、客户端 SDK，以及[主题市场](https://github.com/FengQiuFQ/maplesu-theme-market)。 |
 | **[Ace 6 RAM Boot](https://github.com/FengQiuFQ/Maple-RAMiOS-build)** | 一加 Ace 6 的 ARM64 UEFI 启动菜单。支持用机身按键选择 USB 传输、查看硬件信息或重启。[公开构建](https://github.com/FengQiuFQ/Maple-RAMiOS-build/actions/workflows/ace6.yml) |
 | **[HouseQuiz Arena](https://github.com/FengQiuFQ/house-quiz-arena)** | 校园四院实时知识竞赛系统。选手在手机上作答，观众在大屏看进度，主持人统一揭晓成绩。 |
 
 ## 上游贡献 · Upstream
 
-我在 [tiann/iDroid](https://github.com/tiann/iDroid) 的贡献已有 [80+ 个 PR 合入主线](https://github.com/tiann/iDroid/pulls?q=is%3Apr+is%3Amerged+author%3AFengQiuFQ+base%3Amain)，其中包括：
+[tiann/iDroid](https://github.com/tiann/iDroid) 已将我提交的 [80 多个 PR](https://github.com/tiann/iDroid/pulls?q=is%3Apr+is%3Amerged+author%3AFengQiuFQ+base%3Amain) 合入主线。其中三个例子：
 
 - **相机** · [#3170](https://github.com/tiann/iDroid/pull/3170)　让预览和录像共用同一帧的时间戳。
-- **图形** · [#3085](https://github.com/tiann/iDroid/pull/3085)　修正 GPU 图像回收顺序，避免后提交的任务挡住先前的图像释放。
-- **音频** · [#1867](https://github.com/tiann/iDroid/pull/1867)　插入耳机时沿用耳机原有音量，而不是把扬声器音量带过去。
+- **图形** · [#3085](https://github.com/tiann/iDroid/pull/3085)　按提交顺序回收图像，避免较早的帧被后续 GPU 任务阻塞。
+- **音频** · [#1867](https://github.com/tiann/iDroid/pull/1867)　插入耳机时沿用 Android 为耳机保存的音量，不再套用扬声器音量。
 
 ---
 
